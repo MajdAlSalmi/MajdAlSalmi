@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=180&section=header&text=Majd%20Al-Salmi&fontSize=48&fontColor=ffffff&fontAlignY=35" width="100%" alt="Majd Al-Salmi" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=3B82F6&center=true&vCenter=true&width=600&lines=Software+Engineering+Graduate;Backend+%26+Full-Stack+Developer;Based+in+Muscat%2C+Oman" alt="Software Engineering Graduate, Backend and Full-Stack Developer, Muscat, Oman" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=3B82F6&center=true&vCenter=true&width=600&lines=01001101+01100001+01101010+01100100;Hi%2C+I%27m+Majd;Software+Engineering+Graduate;Backend+%26+Full-Stack+Developer;Based+in+Muscat%2C+Oman" alt="Software Engineering Graduate, Backend and Full-Stack Developer, Muscat, Oman" />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/majd-al-salmi)
 [![Email](https://img.shields.io/badge/Email-Contact%20me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:alsalmimajd7@gmail.com)
@@ -36,9 +36,8 @@ Also: JWT and session-based authentication
 
 ### 🗄️ Databases
 <img src="https://skillicons.dev/icons?i=mysql,mongodb,firebase" alt="MySQL, MongoDB, Firebase" />
-
-![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge)
-![PL/SQL](https://img.shields.io/badge/PL%2FSQL-F80000?style=for-the-badge)
+<img src="Oracle.svg" width="48" height="48" alt="Oracle" title="Oracle" />
+<img src="Plsql.svg" width="48" height="48" alt="PL/SQL" title="PL/SQL" />
 
 ### 🧰 Tools
 <img src="https://skillicons.dev/icons?i=git,github,maven,postman,idea,vscode,visualstudio,figma" alt="Git, GitHub, Maven, Postman, IntelliJ IDEA, VS Code, Visual Studio, Figma" />
